@@ -6,7 +6,7 @@ goal: 每日進度回報 - 回報昨日工作進度
 
 - Yesterday, I received Brushmo's answers and purchase orders.
 - I sent Brushmo a document with follow-up questions about the orders.
-- I finished implemented M4 for Brushmo Phase 1 yesterday. I'll test it today.
+- I finished implementing M4 for Brushmo Phase 1 yesterday. I'll test it today.
 - I also researched Anthony's VPN idea.
 
 ## 口說練習
